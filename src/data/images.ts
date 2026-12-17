@@ -1,0 +1,23 @@
+import profilePhoto from '../assets/images/optimized/profile_photo.webp';
+import arizikiLogo from '../assets/images/logos/ariziki_logo.webp';
+import chiquetLogo from '../assets/images/logos/chiquet_logo.webp';
+import emnLogo from '../assets/images/logos/emn_logo.webp';
+import etapesConsultingLogo from '../assets/images/logos/etapes_consulting_logo.webp';
+import gdgParakouLogo from '../assets/images/logos/gdg_parakou_logo.webp';
+import hotel2FevrierLogo from '../assets/images/logos/hotel_2_fevrier_logo.webp';
+import marvinLogo from '../assets/images/logos/marvin_logo.webp';
+import mexcLogo from '../assets/images/logos/mexc_logo.webp';
+import orangeTravelLogo from '../assets/images/logos/orange_travel_logo.webp';
+import waxangariLogo from '../assets/images/logos/waxangari_logo.webp';
+
+export const PROFILE_PHOTO = profilePhoto;
+export const ARIZIKI_LOGO = arizikiLogo;
+export const CHIQUET_LOGO = chiquetLogo;
+export const EMN_LOGO = emnLogo;
+export const ETAPES_CONSULTING_LOGO = etapesConsultingLogo;
+export const GDG_PARAKOU_LOGO = gdgParakouLogo;
+export const HOTEL_2_FEVRIER_LOGO = hotel2FevrierLogo;
+export const MARVIN_LOGO = marvinLogo;
+export const MEXC_LOGO = mexcLogo;
+export const ORANGE_TRAVEL_LOGO = orangeTravelLogo;
+export const WAXANGARI_LOGO = waxangariLogo;
